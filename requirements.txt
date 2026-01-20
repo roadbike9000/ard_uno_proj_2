@@ -1,0 +1,12 @@
+# Development Tools
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+pylint>=2.15.0
+mypy>=0.990
+isort>=5.10.0
+pre-commit>=3.0.0
+
+# Runtime Dependencies
+# Add your runtime dependencies here
