@@ -1,0 +1,1 @@
+There are two red LEDs and one green LED on the breadboard along with a push button. When the button is not pushed, the green LED is on. When the button is pushed, the green LED is off and the two red LEDs blink alternately.

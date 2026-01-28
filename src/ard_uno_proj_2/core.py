@@ -12,10 +12,18 @@ class Core:
 
     Attributes:
         param1: Stored input parameter
+
+    Raises:
+        TypeError: If param1 is not a string
+        ValueError: If param1 is None
     """
 
-    def __init__(self, param1: str):
+    def __init__(self, param1: str) -> None:
         """Initialize Core with parameters."""
+        if param1 is None:
+            raise ValueError("param1 cannot be None")
+        if not isinstance(param1, str):
+            raise TypeError(f"param1 must be str, got {type(param1).__name__}")
         self.param1 = param1
 
     def process(self) -> str:

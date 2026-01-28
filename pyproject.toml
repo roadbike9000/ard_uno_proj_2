@@ -7,7 +7,7 @@ name = "ard_uno_proj_2"
 version = "0.1.0"
 description = "Project 2 Spaceship Interface"
 authors = [
-    {name = "Jeff Smathers using Claude ", email = "roadbike.rjs@gmail.com"}
+    {name = "Jeff Smathers", email = "roadbike.rjs@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.9"

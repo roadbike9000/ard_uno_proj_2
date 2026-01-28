@@ -2,22 +2,26 @@
 Setup configuration for ard_uno_proj_2
 """
 
-from setuptools import setup, find_packages
 from pathlib import Path
+
+from setuptools import find_packages, setup
 
 # Read README for long description
 this_directory = Path(__file__).parent
-long_description = (this_directory / "README.md").read_text()
+try:
+    long_description = (this_directory / "README.md").read_text()
+except FileNotFoundError:
+    long_description = "Project 2 Spaceship Interface"
 
 setup(
     name="ard_uno_proj_2",
     version="0.1.0",
-    author="Jeff Smathers using Claude ",
+    author="Jeff Smathers",
     author_email="roadbike.rjs@gmail.com",
     description="Project 2 Spaceship Interface",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/Jeff Smathers using Claude /ard_uno_proj_2",
+    url="https://github.com/jsmathers/ard_uno_proj_2",
     package_dir={"": "src"},
     packages=find_packages(where="src"),
     classifiers=[

@@ -1,28 +1,20 @@
 """
 utils module for ard_uno_proj_2.
+
+Provides validation utilities for the Spaceship Interface.
 """
 
+from typing import Any
 
-class Utils:
+
+def validate_input(value: Any) -> bool:
     """
-    Utils handles processing operations.
+    Validate that input is a non-empty string.
 
     Args:
-        param1: Input parameter for processing
+        value: The input value to validate
 
-    Attributes:
-        param1: Stored input parameter
+    Returns:
+        True if valid, False otherwise
     """
-
-    def __init__(self, param1: str):
-        """Initialize Utils with parameters."""
-        self.param1 = param1
-
-    def process(self) -> str:
-        """
-        Process the input data.
-
-        Returns:
-            Processed result as a string
-        """
-        return f"Processed: {self.param1}"
+    return isinstance(value, str) and len(value.strip()) > 0
